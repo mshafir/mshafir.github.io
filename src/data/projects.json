@@ -36,21 +36,21 @@
     "featured": true
   },
   {
+    "name": "mshafir.github.io",
+    "url": "https://github.com/mshafir/mshafir.github.io",
+    "blurb": "Personal portfolio and blog — voxel hero, matrix project tiles, keyboard-driven. React + Vite, prerendered to static HTML.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushedAt": "2026-12-04T14:58:41Z",
+    "featured": false
+  },
+  {
     "name": "earshot",
     "url": "https://github.com/mshafir/earshot",
     "blurb": "Find conversations where your product would help. Claude scores threads, drafts replies and cuts clips in your own repo; you post.",
     "language": "Python",
     "stars": 1,
     "pushedAt": "2026-12-03T19:39:03Z",
-    "featured": false
-  },
-  {
-    "name": "mshafir.github.io",
-    "url": "https://github.com/mshafir/mshafir.github.io",
-    "blurb": "Personal portfolio and blog — voxel hero, matrix project tiles, keyboard-driven. React + Vite, prerendered to static HTML.",
-    "language": "TypeScript",
-    "stars": 0,
-    "pushedAt": "2026-12-03T07:40:08Z",
     "featured": false
   },
   {
