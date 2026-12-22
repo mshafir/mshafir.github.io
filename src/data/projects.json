@@ -36,21 +36,21 @@
     "featured": true
   },
   {
+    "name": "mshafir.github.io",
+    "url": "https://github.com/mshafir/mshafir.github.io",
+    "blurb": "Personal portfolio and blog — voxel hero, matrix project tiles, keyboard-driven. React + Vite, prerendered to static HTML.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushedAt": "2026-12-21T15:39:37Z",
+    "featured": false
+  },
+  {
     "name": "the-other-side-of-freedom",
     "url": "https://github.com/mshafir/the-other-side-of-freedom",
     "blurb": "Low Water, a first-person browser adventure following Boston King's escape through Revolutionary New Jersey. Based on his 1798 memoir.",
     "language": "JavaScript",
     "stars": 0,
     "pushedAt": "2026-12-21T07:52:29Z",
-    "featured": false
-  },
-  {
-    "name": "mshafir.github.io",
-    "url": "https://github.com/mshafir/mshafir.github.io",
-    "blurb": "Personal portfolio and blog — voxel hero, matrix project tiles, keyboard-driven. React + Vite, prerendered to static HTML.",
-    "language": "TypeScript",
-    "stars": 0,
-    "pushedAt": "2026-12-20T12:31:11Z",
     "featured": false
   },
   {
